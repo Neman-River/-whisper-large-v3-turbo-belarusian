@@ -1,0 +1,8 @@
+inspiration_project
+learning_and_tests
+
+*.log
+.DS_Store
+.vscode
+
+
