@@ -1,8 +1,40 @@
+# Manually excluded directories
 inspiration_project
 learning_and_tests
 
-*.log
+# macOS
 .DS_Store
+
+# Editor
 .vscode
 
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+dist/
+.pytest_cache/
 
+# Environments
+.venv/
+.env
+
+# uv
+uv.lock
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# MLflow
+mlruns/
+
+# Model weights (large binary files)
+*.pt
+*.bin
+*.safetensors
+*.gguf
