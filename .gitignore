@@ -1,6 +1,7 @@
-# Manually excluded directories
+# Manually excluded directories/files
 inspiration_project
 learning_and_tests
+project_plan_11k.md
 
 # macOS
 .DS_Store
